@@ -2,6 +2,18 @@
   "name": "magpie-yuankongai",
   "version": "0.2.4",
   "description": "magpie provider plugin for ChatExcel — browser login and local import, OpenAI-compatible chat completions.",
+  "homepage": "https://github.com/Johorion/magpie-yuankongai#readme",
+  "bugs": {
+    "url": "https://github.com/Johorion/magpie-yuankongai/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Johorion/magpie-yuankongai.git"
+  },
+  "author": "baijiu666",
+  "contributors": [
+    "Johorion"
+  ],
   "type": "module",
   "main": "./index.mjs",
   "exports": "./index.mjs",
