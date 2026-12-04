@@ -1,0 +1,34 @@
+# 更新记录
+
+## 0.2.4 — 2026-12-04
+
+- ChatExcel 推理等级实测：`low` / `high` / `max` 都可用；`low` 仍有 thinking，`max` 最长。
+- ChatExcel 并发：5 路 2.9 秒、10 路 4.1 秒、20 路 6.8 秒，全部 200。`maxConcurrency` 设为 20。
+
+## 0.2.3 — 2026-12-04
+
+- 推理等级：`low` / `high` / `max`，默认 `max`。实测 `low` 无 thinking，`high` 与 `max` 有 thinking。
+- 并发：5 路 6.1 秒、10 路 30.5 秒、20 路 106.6 秒，全部 200。`maxConcurrency` 设为 10。
+
+## 0.2.2 — 2026-12-04
+
+- E2Sci 视觉：图片先上传到会话 `/agent/sessions/{id}/files`，再以 `input_file_ids` 随 turn 发送。实测 200，能读出截图文字。
+- E2Sci 每日签到：`/api/v1/points/getClaimDailyRewardState` 与 `/api/v1/points/claimYourDailyReward`，每天 100,000 积分。
+- 模型改为真实 ID `deepseek-v4-flash-0731`，上下文 1,000,000，输出 65,536。
+
+## 0.2.1 — 2026-12-04
+
+- E2Sci 改为真实模型 ID `deepseek-v4-flash-0731`。
+- 实测上下文：1,000,000 返回 200；1,040,000 失败。上限设为 1,000,000。
+- 对话链路已打通：创建会话 `/agent/sessions` → 创建 turn → 读取 `/agent/v1/generations/{id}/events`。
+- E2Sci 自带内部工具（搜索、文件、Python 等）；客户端传入的 `tools` 会被忽略。
+
+## 0.2.0 — 2026-12-04
+
+- 插件改名为 `magpie-yuankongai`，显示名「元空 AI」。
+- 一个包提供两个供应商：`chatexcel`（酷表 ChatExcel）与 `e2sci`（E2Sci）。
+- `chatexcel`：保留浏览器登录、从本机导入、签到、积分与 `X-Uid`。
+- `e2sci`：新增浏览器登录；模型 `e2sci-default`；走 `/api/v1/sessions/{id}/turns` 与 SSE 事件。
+- 两个供应商使用各自的图标。
+
+## 0.1.4 — 2026-12-04

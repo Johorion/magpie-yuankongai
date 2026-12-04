@@ -1,0 +1,33 @@
+# 元空AI · magpie 插件
+
+把元空AI 的两条产品线接进 [magpie](https://usemagpie.ai)。
+
+## 渠道
+
+| 渠道 | provider | 登录方式 | 模型 |
+|---|---|---|---|
+| 酷表 ChatExcel | `chatexcel` | 浏览器登录、从本机导入 | `deepseek-v4.1-flash` |
+| E2Sci | `e2sci` | 浏览器登录 | `e2sci-default` |
+
+## 酷表 ChatExcel
+
+- 上下文 1,048,566，输出 65,536，支持推理
+- 每天签到 1500 积分
+- 积分不足返回 `402 quota_exceeded`
+
+## E2Sci
+
+- 只支持浏览器登录
+- 支持图片输入
+- 每天签到 100,000 积分
+- 使用 E2SCI 会话 / turn 接口，不是 OpenAI 兼容网关
+
+## 安装
+
+```bash
+magpie plugin add D:\AI\magpie\magpie-yuankongai
+```
+
+## 许可
+
+MIT
