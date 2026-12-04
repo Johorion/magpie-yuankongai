@@ -1,6 +1,6 @@
 {
   "name": "magpie-yuankongai",
-  "version": "0.2.4",
+  "version": "0.2.5",
   "description": "magpie provider plugin for ChatExcel — browser login and local import, OpenAI-compatible chat completions.",
   "type": "module",
   "main": "./index.mjs",
